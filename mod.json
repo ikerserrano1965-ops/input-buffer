@@ -1,0 +1,55 @@
+{
+    "geode": "4.0.1",
+    "version": "v1.0.0",
+    "gd": {
+        "win": "2.2074",
+        "mac": "2.2074",
+        "android": "2.2074",
+        "ios": "2.2074"
+    },
+    "id": "sotired.input-buffer",
+    "name": "Input Buffer",
+    "developer": "sotired",
+    "description": "Buffers inputs across physics frames so early clicks still catch orbs, pads and jump rings. Release-aware, death-safe, per-gamemode togglable.",
+    "tags": ["gameplay", "utility"],
+    "settings": {
+        "enabled": {
+            "name": "Enabled",
+            "description": "Master toggle. Turn input buffering on or off without unloading the mod.",
+            "type": "bool",
+            "default": true
+        },
+        "buffer-steps": {
+            "name": "Buffer Frames",
+            "description": "How many frames an early press keeps re-trying. 1 = very tight, 3 = default, 6+ = sloppy.",
+            "type": "int",
+            "default": 3,
+            "min": 1,
+            "max": 12
+        },
+        "only-practice": {
+            "name": "Practice Mode Only",
+            "description": "Only buffer inputs while the current level is in practice mode.",
+            "type": "bool",
+            "default": false
+        },
+        "player-2": {
+            "name": "Buffer Player 2",
+            "description": "Also buffer inputs for player 2 in dual-mode sections.",
+            "type": "bool",
+            "default": true
+        },
+        "jump-only": {
+            "name": "Jump Button Only",
+            "description": "Only buffer the jump button (not left/right). Recommended for swing and dual-control sections.",
+            "type": "bool",
+            "default": false
+        },
+        "clear-on-death": {
+            "name": "Clear On Death",
+            "description": "Drop any pending buffered inputs the moment the player dies. Prevents ghost clicks on respawn.",
+            "type": "bool",
+            "default": true
+        }
+    }
+}
